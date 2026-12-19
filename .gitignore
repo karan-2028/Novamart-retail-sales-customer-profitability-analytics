@@ -1,0 +1,25 @@
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables and secrets
+.env
+.env.local
+*.pem
+*.key
+*credentials*.json
+*secret*
+
+# Local database dumps and temporary exports
+*.sql.bak
+*.dump
+scratch/
+tmp/
+~$*
